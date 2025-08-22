@@ -1,4 +1,5 @@
 # 🏓 MCP Ping-Pong Server by Remote Call
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/kimtth/mcp-remote-call-ping-pong)](https://archestra.ai/mcp-catalog/kimtth__mcp-remote-call-ping-pong)
 
 An experimental and educational Ping-Pong server demonstrating MCP (Model Context Protocol) calls via FastAPI.
 
